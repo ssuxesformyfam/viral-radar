@@ -30,6 +30,7 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 import time
+import traceback
 import smtplib
 from email.message import EmailMessage
 
@@ -526,12 +527,17 @@ def verify_candidates(key, songs, existing_ids, prev=None):
 
 # ---------------------------------------------------------------- Shazam 퇴장 필터
 
+# Shazam 한국 순위 그대로의 (아티스트, 곡명) 목록. 커버 차트가 후보로 쓴다.
+SHAZAM_PAIRS = []
+
+
 def fetch_shazam_kr():
     """
     kworb의 Shazam 한국 Top 200을 긁어서 정규화 키 집합으로 반환.
     여기 이미 있으면 = 대중까지 넘어감 = 커버 타이밍 늦음.
     """
     keys = set()
+    SHAZAM_PAIRS.clear()
     try:
         r = requests.get(KWORB_KR, timeout=30,
                          headers={"User-Agent": "Mozilla/5.0"})
@@ -549,7 +555,10 @@ def fetch_shazam_kr():
             a, _, t = txt.partition(" - ")
             a, t = clean_piece(a), clean_piece(t)
             if a and t:
-                keys.add(norm_key(a, t))
+                k = norm_key(a, t)
+                if k not in keys:
+                    SHAZAM_PAIRS.append((a, t))
+                keys.add(k)
     except Exception as e:
         log(f"  ! kworb 실패: {e}")
     return keys
@@ -1120,6 +1129,66 @@ def save_state(songs, prev, today):
 
 # ---------------------------------------------------------------- 메인
 
+# ---------------------------------------------------------------- 커버 차트 연결
+
+def run_cover(key, today, results, prev):
+    """커버 차트(cover.py). 여기서 무슨 일이 나도 레이더는 멀쩡히 끝나야 한다."""
+    try:
+        import cover
+        return cover.run(sys.modules[__name__], key, today, results, prev,
+                         list(SHAZAM_PAIRS))
+    except Exception as e:
+        log(f"! 커버 차트 실패 — 레이더만 진행: {e}")
+        traceback.print_exc()
+        return None
+
+
+def finish(key, today, radar_path, results, prev):
+    """커버 차트 → LATEST.md → 메일. 레이더 리포트를 쓴 뒤에 부른다."""
+    log("커버 차트")
+    cov = run_cover(key, today, results, prev)
+    if cov is not None:
+        import cover
+        cover.write_latest(cov["text"], radar_path)
+        log(f"   → {cov['path']}")
+    elif radar_path:
+        write_latest(radar_path)
+
+    log("메일")
+    quota_hit = API_ERRORS["quota"] > 0
+    if cov is not None:
+        import cover
+        cover.send_mail(sys.modules[__name__], cov, results, today, quota_hit)
+    else:
+        send_mail(results, today, quota_hit)
+
+
+def radar_from_state(prev, today):
+    """
+    오늘 레이더가 이미 돈 뒤 수동으로 다시 돌릴 때 쓰는 레이더 결과 대용품.
+    저장된 상태에서 오늘 잡힌 곡 중 진영 2개 이상인 것만 추린다.
+    """
+    out = []
+    for k, v in prev.items():
+        if v.get("last_seen") != today:
+            continue
+        n = len(v.get("channels", []))
+        try:
+            days = (datetime.strptime(today, "%Y-%m-%d")
+                    - datetime.strptime(v.get("first_seen", today), "%Y-%m-%d")).days
+        except Exception:
+            days = 0
+        out.append({
+            "key": k, "artist": v.get("artist", ""), "title": v.get("title", ""),
+            "channels": n, "views": v.get("views", 0), "days": days,
+            "passes": n >= MIN_CHANNELS and v.get("views", 0) >= MIN_VIEWS and days <= 10,
+            "stale": False, "score": n * 1.0 + math.log10(v.get("views", 0) + 1),
+            "on_shazam": False, "best_video": None,
+        })
+    out.sort(key=lambda r: r["score"], reverse=True)
+    return out
+
+
 def main():
     key = os.environ.get("YOUTUBE_API_KEY", "").strip()
     if not key:
@@ -1131,6 +1200,19 @@ def main():
 
     prev, first_run = load_state()
     log(f"이전 상태: {len(prev)}곡 {'(첫 실행)' if first_run else ''}")
+
+    # 같은 날 손으로 한 번 더 돌리면 레이더는 건너뛰고 커버 차트만 돈다.
+    # 레이더 1회가 할당량 절반 넘게(약 5,700/10,000) 먹어서, 둘 다 다시 돌리면
+    # 오후에 할당량이 터지고 다음 날 아침 실행까지 망가진다.
+    radar_path = f"{REPORT_DIR}/{today}.md"
+    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+    if manual and os.path.exists(radar_path) and not os.environ.get("FORCE_RADAR"):
+        log("오늘 레이더는 이미 돌았어 — 커버 차트만 다시 돌린다")
+        log("Shazam 한국 200")
+        fetch_shazam_kr()
+        finish(key, today, radar_path, radar_from_state(prev, today), prev)
+        log("완료 (커버 차트만)")
+        return
 
     log("1) 유튜브 후보 수집")
     vids, qstats = collect_candidates(key)
@@ -1149,8 +1231,9 @@ def main():
             "samples": [],
         }
         path = write_report([], today, first_run, 0, 0, diag)
-        write_latest(path)
-        log(f"완료(빈 결과) → {path}")
+        fetch_shazam_kr()
+        finish(key, today, path, [], prev)
+        log(f"완료(레이더 빈 결과) → {path}")
         sys.exit(0)
 
     log("2) 조회수 / 구독자 보강")
@@ -1193,11 +1276,10 @@ def main():
         "samples": [v["title"] for v in vids[:20]],
     }
     path = write_report(results, today, first_run, len(vids), len(songs), diag)
-    write_latest(path)
     save_state(songs, prev, today)
 
-    log("9) 메일")
-    send_mail(results, today, API_ERRORS["quota"] > 0)
+    log("9) 커버 차트 + 메일")
+    finish(key, today, path, results, prev)
     if API_ERRORS["quota"]:
         log(f"!! 할당량 초과로 검색 {API_ERRORS['quota']}건 거절 — 결과 불완전")
     log(f"완료 → {path}")
