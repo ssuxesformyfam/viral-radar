@@ -1,3 +1,118 @@
+# 커버 차트 — 2026-12-17 (목)
+
+_작은 채널(구독 1만 미만)이 올린 최근 14일 커버가 실제로 조회수를 받는지로 매긴 순위야. 큰 채널 성적은 안 봐._
+
+| # | 판정 | 곡 | 터짐률 | 하루 조회 | 7일 커버 | 추세 | 출처 |
+|---|------|-----|--------|----------|----------|------|------|
+| 1 | 🔥 지금 올려 | **연애의 조건 – 베스티** | 100% (7/7) | 3.9만 | 13 | NEW | 커버 발굴 |
+| 2 | 🔥 지금 올려 | **Bad Apple – Ado** | 72% (13/18) | 944 | 24 | NEW | 커버 발굴 |
+| 3 | 🔥 지금 올려 | **Love is Blind – CODE KUNST & Jung Kook** | 78% (7/9) | 464 | 10 | NEW | Shazam |
+| 4 | 👀 해볼 만 | **The End Of The World – SIENNA SPIRO** | 40% (2/5) | 139 | 5 | NEW | Shazam |
+
+---
+
+### 1. 🔥 연애의 조건 – 베스티
+
+- 작은 채널 커버 **7개 중 7개 터짐** (터짐률 100%)
+- 작은 채널 커버 하루 조회 중앙값 **3.9만회** · 추세 NEW
+- 최근 7일 새 커버 13개 (3일 5개) · 2주 전체 14개
+- 참고할 커버: [연애의조건 커버하고 실트1위간 남돌](https://youtu.be/Kw-j_0C-wog) — 딸기랑 · 구독 1,380 · 조회 70.9만
+- [이번 주 커버 둘러보기](https://www.youtube.com/results?search_query=%EC%97%B0%EC%95%A0%EC%9D%98+%EC%A1%B0%EA%B1%B4+%EC%BB%A4%EB%B2%84&sp=EgIIAw%3D%3D)
+
+### 2. 🔥 Bad Apple – Ado
+
+- 작은 채널 커버 **18개 중 13개 터짐** (터짐률 72%)
+- 작은 채널 커버 하루 조회 중앙값 **944회** · 추세 NEW
+- 최근 7일 새 커버 24개 (3일 6개) · 2주 전체 25개
+- 참고할 커버: [[Ado]  "Bad Apple!!" Cover ](https://youtu.be/ZW2_73pi_Pw) — Ado Fan  · 구독 5,440 · 조회 219.2만
+- [이번 주 커버 둘러보기](https://www.youtube.com/results?search_query=Bad+Apple+%EC%BB%A4%EB%B2%84&sp=EgIIAw%3D%3D)
+
+### 3. 🔥 Love is Blind – CODE KUNST & Jung Kook
+
+- 작은 채널 커버 **9개 중 7개 터짐** (터짐률 78%)
+- 작은 채널 커버 하루 조회 중앙값 **464회** · 추세 NEW
+- 최근 7일 새 커버 10개 (3일 5개) · 2주 전체 18개
+- 참고할 커버: [Love is Blind (COVER) #codekunst #jungkook #loveisblind #cover](https://youtu.be/v24BhtK8Obs) — lewyn 르윈 · 구독 7,270 · 조회 4.0만
+- [이번 주 커버 둘러보기](https://www.youtube.com/results?search_query=Love+is+Blind+%EC%BB%A4%EB%B2%84&sp=EgIIAw%3D%3D)
+
+### 4. 👀 The End Of The World – SIENNA SPIRO
+
+- 작은 채널 커버 **5개 중 2개 터짐** (터짐률 40%)
+- 작은 채널 커버 하루 조회 중앙값 **139회** · 추세 NEW
+- 최근 7일 새 커버 5개 (3일 2개) · 2주 전체 10개
+- 참고할 커버: [The End of the World by Sienna Spiro [Vocal Cover] #SiennaSpiro #doomsday #marvelstudios #marvel](https://youtu.be/aqPwRfDu8kQ) — Aira Diva · 구독 219 · 조회 2,485
+- [이번 주 커버 둘러보기](https://www.youtube.com/results?search_query=The+End+Of+The+World+%EC%BB%A4%EB%B2%84&sp=EgIIAw%3D%3D)
+
+---
+
+## 🌱 선점 후보 (원곡 뜨는 중 · 커버 아직 적음)
+
+_커버가 거의 없어서 터짐률을 못 재. 원곡이 불붙는 중이라 먼저 올리면 검색을 독차지할 수 있는 자리야. 부를 만한 곡인지는 형 귀로._
+
+- **NO F KERY – 식케이 , Lil Moshpit** · 레이더 6일차 · 2주 커버 1개 · [원곡](https://www.youtube.com/results?search_query=%EC%8B%9D%EC%BC%80%EC%9D%B4+%2C+Lil+Moshpit+NO+F+KERY)
+- **잘자 – BE O** · 레이더 1일차 · 2주 커버 0개 · [원곡](https://www.youtube.com/results?search_query=BE+O+%EC%9E%98%EC%9E%90)
+- **OK OK OK – 식케이 , Lil Moshpit** · 레이더 6일차 · 2주 커버 0개 · [원곡](https://www.youtube.com/results?search_query=%EC%8B%9D%EC%BC%80%EC%9D%B4+%2C+Lil+Moshpit+OK+OK+OK)
+- **Slayz – Ryuhaif, 양홍원** · 레이더 1일차 · 2주 커버 0개 · [원곡](https://www.youtube.com/results?search_query=Ryuhaif%2C+%EC%96%91%ED%99%8D%EC%9B%90+Slayz)
+
+---
+
+## 나머지 (오늘은 비추)
+
+- ❔ Runaway – AURORA · 표본 부족 · 작은 채널 커버 2개뿐 · 7일 커버 7개 · 커버 발굴
+- ❔ 꿈꾸던 어른이 되었나요? – 머무르 · 표본 부족 · 작은 채널 커버 2개뿐 · 7일 커버 7개 · 커버 발굴
+- ❔ coversong · 표본 부족 · 작은 채널 커버 1개뿐 · 7일 커버 4개 · 커버 발굴
+- ❔ Wedding Dress – TAEYANG · 표본 부족 · 작은 채널 커버 1개뿐 · 7일 커버 1개 · Shazam
+- ❔ Dilruba Dilnasheen – WHO SANG IT BETTER · 표본 부족 · 작은 채널 커버 1개뿐 · 7일 커버 4개 · 커버 발굴
+- ❔ CÓMO SONARÍA TOUCH – katseye · 표본 부족 · 작은 채널 커버 0개뿐 · 7일 커버 1개 · 커버 발굴
+- ❔ 역대급 뷰티풀 띵스 TOP5 – 여러분의 1위는 · 표본 부족 · 작은 채널 커버 0개뿐 · 7일 커버 1개 · 커버 발굴
+- ❔ Beautyful things – 3 incredible performances · 표본 부족 · 작은 채널 커버 1개뿐 · 7일 커버 2개 · 커버 발굴
+
+---
+
+## 커버 차트 진단
+
+| 발굴 검색어 | 수확 |
+|------|------|
+| `커버` | 50 |
+| `노래 커버` | 50 |
+| `cover` | 50 |
+| `남자 커버` | 50 |
+
+보컬 커버로 인정 121건 · 곡 인식 실패 9건 · 확인한 곡 16개
+
+제목 → 인식 결과 표본 (곡 인식이 틀리면 이걸 보고 고친다):
+
+- `CÓMO SONARÍA TOUCH / KATSEYE EN ESPAÑOL 💛 #touch #katseye #cover` → CÓMO SONARÍA TOUCH / katseye
+- `Dilruba Dilnasheen | WHO SANG IT BETTER | #cover #duet #dilrubadilnash` → Dilruba Dilnasheen / WHO SANG IT BETTER (순서 불확실)
+- `BEAUTIFUL THINGS ❤️ 4 SINGERS, 4 AMAZING COVERS! WHO SANG IT BEST? 🎤🔥` → 인식 실패
+- `역대급 뷰티풀 띵스 커버 TOP5｜여러분의 1위는?` → 역대급 뷰티풀 띵스 TOP5 / 여러분의 1위는 (순서 불확실)
+- `Dilruba Dilnasheen | WHO SANG IT BETTER | #cover #duet #dilrubadilnash` → Dilruba Dilnasheen / WHO SANG IT BETTER (순서 불확실)
+- `[Ado]  "Bad Apple!!" Cover ` → Bad Apple / Ado
+- `Beautyful things - 3 incredible cover performances 🔥🎵` → Beautyful things / 3 incredible performances (순서 불확실)
+- `Beautiful thing, music cover` → Beautiful thing music / 아티스트 모름
+- `Vocês odeiam as mulheres... #cover` → Vocês odeiam as mulheres / 아티스트 모름
+- `Best Beautiful Things Singing Cover Ranked Ever` → 인식 실패
+- `kesel boleh marah boleh #shortvideo #cover #coversong #lucu` → kesel boleh marah boleh coversong / 아티스트 모름
+- `야라라라 [YARARARA / ABM]ㅣ아카네 리제(Akane Lize) 【COVER】` → 아카네 리제 / 야라라라 (순서 불확실)
+- `연애의조건 커버하고 실트1위간 남돌` → 연애의 조건 / 베스티
+- `Runaway - AURORA | #cover #viral #shortsfeed #trending #trend #songs #` → Runaway / AURORA (순서 불확실)
+- `Runaway - AURORA | #cover #viral #shortsfeed #trending #trend #songs #` → Runaway / AURORA (순서 불확실)
+- `🎧 Jungkook, Ahyeon: Seven #kpop #jungkook #bts #ahyeon #babymonster #s` → Jungkook Ahyeon Seven / bts
+- `Ithino Aadame ❤️ | Beautiful Malayalam Cover | Gayathri Suresh #shorts` → Ithino Aadame / Beautiful Malayalam (순서 불확실)
+- `Runaway - AURORA | #cover #viral #shortsfeed #trending #trend #songs #` → Runaway / AURORA (순서 불확실)
+- `홍련화 [紅蓮華 l LiSA] / 토키노 메리 (Tokino Mary) Cover` → 토키노 메리 / 홍련화 (순서 불확실)
+- `잠드는 거리 [「ねむるまち」 / くじら] / 하나코 나나 COVER` → ねむるまち / 잠드는 거리 (순서 불확실)
+- `Cover | Lifetime - SUNGHO (원곡 : Justin Bieber)` → Lifetime / Justin Bieber
+- `Runaway - AURORA | #cover #viral #shortsfeed #trending #trend #songs #` → Runaway / AURORA (순서 불확실)
+- `《no no no》the best amazing #cover #topaurarank` → no no no / the best amazing (순서 불확실)
+- `Esta Miss hizo un COVER de Hoottie Frutti de Katseye y todos amamos😱` → 인식 실패
+- `Kaabil Tarif Too 😱 Trending Cover Song 🔥 #shorts` → Kaabil Tarif Too Trending Song / 아티스트 모름
+
+**읽는 법** — `터짐률`은 작은 채널 커버 중 조회수가 1,000회와 구독자 수를 둘 다 넘은 비율이야. 구독자보다 많이 봤다는 건 검색·쇼츠 피드에서 사람이 들어왔다는 뜻. `하루 조회`는 그 작은 채널 커버들의 하루 평균 조회 중앙값. `7일 커버`가 30개를 넘으면 경쟁이 세서 묻히기 쉬워.
+
+
+---
+
 # 바이럴 레이더 — 2026-12-17
 
 수집 영상 553건 · 곡 후보 56곡 · 독립 진영 2개 이상 + 조회 800회 이상 → 3곡

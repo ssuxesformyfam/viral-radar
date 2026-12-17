@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-17",
+ "chart": [
+  {
+   "key": "연애의조건",
+   "artist": "베스티",
+   "title": "연애의 조건",
+   "certain": true
+  },
+  {
+   "key": "badapple",
+   "artist": "Ado",
+   "title": "Bad Apple",
+   "certain": true
+  },
+  {
+   "key": "loveisblind",
+   "artist": "CODE KUNST & Jung Kook",
+   "title": "Love is Blind",
+   "certain": true
+  },
+  {
+   "key": "theendoftheworld",
+   "artist": "SIENNA SPIRO",
+   "title": "The End Of The World",
+   "certain": true
+  }
+ ],
+ "songs": {
+  "연애의조건": {
+   "artist": "베스티",
+   "title": "연애의 조건",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 39206.4,
+   "hit_rate": 1.0,
+   "n7": 13
+  },
+  "badapple": {
+   "artist": "Ado",
+   "title": "Bad Apple",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 944.9,
+   "hit_rate": 0.7222222222222222,
+   "n7": 24
+  },
+  "loveisblind": {
+   "artist": "CODE KUNST & Jung Kook",
+   "title": "Love is Blind",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 464.7,
+   "hit_rate": 0.7777777777777778,
+   "n7": 10
+  },
+  "theendoftheworld": {
+   "artist": "SIENNA SPIRO",
+   "title": "The End Of The World",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 139.6,
+   "hit_rate": 0.4,
+   "n7": 5
+  },
+  "nofkery": {
+   "artist": "식케이 , Lil Moshpit",
+   "title": "NO F KERY",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 255.5,
+   "hit_rate": null,
+   "n7": 1
+  },
+  "beo|잘자": {
+   "artist": "BE O",
+   "title": "잘자",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 0
+  },
+  "okokok": {
+   "artist": "식케이 , Lil Moshpit",
+   "title": "OK OK OK",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 0
+  },
+  "ryuhaif양홍원|slayz": {
+   "artist": "Ryuhaif, 양홍원",
+   "title": "Slayz",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 0
+  },
+  "?aurora|runaway": {
+   "artist": "AURORA",
+   "title": "Runaway",
+   "certain": false,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 9267.1,
+   "hit_rate": null,
+   "n7": 7
+  },
+  "꿈꾸던어른이되었나요": {
+   "artist": "머무르",
+   "title": "꿈꾸던 어른이 되었나요?",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 6500.8,
+   "hit_rate": null,
+   "n7": 7
+  },
+  "coversong": {
+   "artist": "",
+   "title": "coversong",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 3930.3,
+   "hit_rate": null,
+   "n7": 4
+  },
+  "weddingdress": {
+   "artist": "TAEYANG",
+   "title": "Wedding Dress",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 9.7,
+   "hit_rate": null,
+   "n7": 1
+  },
+  "?dilrubadilnasheen|whosangitbetter": {
+   "artist": "WHO SANG IT BETTER",
+   "title": "Dilruba Dilnasheen",
+   "certain": false,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 11.8,
+   "hit_rate": null,
+   "n7": 4
+  },
+  "cmosonaratouch": {
+   "artist": "katseye",
+   "title": "CÓMO SONARÍA TOUCH",
+   "certain": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 1
+  },
+  "?여러분의1위는|역대급뷰티풀띵스top5": {
+   "artist": "여러분의 1위는",
+   "title": "역대급 뷰티풀 띵스 TOP5",
+   "certain": false,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 1
+  },
+  "?3incredibleperformances|beautyfulthings": {
+   "artist": "3 incredible performances",
+   "title": "Beautyful things",
+   "certain": false,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "demand": 40.3,
+   "hit_rate": null,
+   "n7": 2
+  }
+ }
+}
