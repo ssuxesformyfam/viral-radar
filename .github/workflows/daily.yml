@@ -3,7 +3,7 @@ name: 바이럴 레이더 (매일)
 on:
   schedule:
     # 21:00 UTC = 06:00 KST (다음날 아침)
-    - cron: "0 21 * * *"
+    - cron: "17 19 * * *"
   workflow_dispatch:        # 버튼 눌러서 수동 실행도 가능
 
 permissions:
