@@ -1,16 +1,10 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "chart": [
   {
    "key": "연애의조건",
    "artist": "베스티",
    "title": "연애의 조건",
-   "certain": true
-  },
-  {
-   "key": "badapple",
-   "artist": "Ado",
-   "title": "Bad Apple",
    "certain": true
   },
   {
@@ -20,9 +14,15 @@
    "certain": true
   },
   {
-   "key": "꿈꾸던어른이되었나요",
-   "artist": "머무르",
-   "title": "꿈꾸던 어른이 되었나요?",
+   "key": "badapple",
+   "artist": "Ado",
+   "title": "Bad Apple",
+   "certain": true
+  },
+  {
+   "key": "theendoftheworld",
+   "artist": "SIENNA SPIRO",
+   "title": "The End Of The World",
    "certain": true
   }
  ],
@@ -32,40 +32,40 @@
    "title": "연애의 조건",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "demand": 25343.8,
+   "last_seen": "2026-12-19",
+   "demand": 16915.1,
    "hit_rate": 1.0,
-   "n7": 11
+   "n7": 10
   },
   "badapple": {
    "artist": "Ado",
    "title": "Bad Apple",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "demand": 663.6,
-   "hit_rate": 0.6111111111111112,
-   "n7": 23
+   "last_seen": "2026-12-19",
+   "demand": 279.9,
+   "hit_rate": 0.5263157894736842,
+   "n7": 25
   },
   "loveisblind": {
    "artist": "CODE KUNST & Jung Kook",
    "title": "Love is Blind",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "demand": 424.1,
-   "hit_rate": 0.7777777777777778,
-   "n7": 12
+   "last_seen": "2026-12-19",
+   "demand": 696.2,
+   "hit_rate": 0.8181818181818182,
+   "n7": 14
   },
   "theendoftheworld": {
    "artist": "SIENNA SPIRO",
    "title": "The End Of The World",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "demand": 265.5,
-   "hit_rate": 0.5,
-   "n7": 5
+   "last_seen": "2026-12-19",
+   "demand": 365.6,
+   "hit_rate": 0.6,
+   "n7": 6
   },
   "nofkery": {
    "artist": "식케이 , Lil Moshpit",
@@ -102,7 +102,7 @@
    "title": "Slayz",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -122,30 +122,30 @@
    "title": "꿈꾸던 어른이 되었나요?",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "demand": 914.3,
-   "hit_rate": 1.0,
-   "n7": 8
+   "last_seen": "2026-12-19",
+   "demand": 7739.0,
+   "hit_rate": 0.75,
+   "n7": 11
   },
   "coversong": {
    "artist": "",
    "title": "coversong",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "demand": 4261.9,
+   "last_seen": "2026-12-19",
+   "demand": 0.0,
    "hit_rate": null,
-   "n7": 8
+   "n7": 6
   },
   "weddingdress": {
    "artist": "TAEYANG",
    "title": "Wedding Dress",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "demand": 15.2,
+   "last_seen": "2026-12-19",
+   "demand": 27.7,
    "hit_rate": null,
-   "n7": 1
+   "n7": 2
   },
   "?dilrubadilnasheen|whosangitbetter": {
    "artist": "WHO SANG IT BETTER",
@@ -192,7 +192,7 @@
    "title": "코드 쿤스트 , 정국 💘",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -202,7 +202,7 @@
    "title": "GO WITH THE FLOW",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -212,9 +212,9 @@
    "title": "Runaway",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "demand": 6349.5,
-   "hit_rate": null,
+   "last_seen": "2026-12-19",
+   "demand": 7144.5,
+   "hit_rate": 1.0,
    "n7": 8
   },
   "loveoptions": {
@@ -242,8 +242,8 @@
    "title": "Dilruba Dilnasheen",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "demand": 10.6,
+   "last_seen": "2026-12-19",
+   "demand": 13.0,
    "hit_rate": null,
    "n7": 4
   },
@@ -256,6 +256,46 @@
    "demand": 0.0,
    "hit_rate": null,
    "n7": 1
+  },
+  "alliwantforchristmasisyou": {
+   "artist": "Mariah Carey",
+   "title": "All I Want For Christmas Is You",
+   "certain": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "demand": 83.4,
+   "hit_rate": 0.6,
+   "n7": 6
+  },
+  "둠스데이ostitheendoftheworld": {
+   "artist": "😭가사부터 심상치 않은 어벤져스",
+   "title": "둠스데이 OST I The End Of The World",
+   "certain": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 0
+  },
+  "allcaps": {
+   "artist": "Madvillain",
+   "title": "All Caps",
+   "certain": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "demand": 2.2,
+   "hit_rate": null,
+   "n7": 2
+  },
+  "beautyfulthings": {
+   "artist": "3 incredible performances",
+   "title": "Beautyful things",
+   "certain": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "demand": 32.3,
+   "hit_rate": null,
+   "n7": 2
   }
  }
 }
