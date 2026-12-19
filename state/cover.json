@@ -1,6 +1,12 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "chart": [
+  {
+   "key": "꿈꾸던어른이되었나요",
+   "artist": "머무르",
+   "title": "꿈꾸던 어른이 되었나요?",
+   "certain": true
+  },
   {
    "key": "연애의조건",
    "artist": "베스티",
@@ -11,12 +17,6 @@
    "key": "loveisblind",
    "artist": "CODE KUNST & Jung Kook",
    "title": "Love is Blind",
-   "certain": true
-  },
-  {
-   "key": "badapple",
-   "artist": "Ado",
-   "title": "Bad Apple",
    "certain": true
   },
   {
@@ -32,40 +32,40 @@
    "title": "연애의 조건",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
-   "demand": 16915.1,
+   "last_seen": "2026-12-20",
+   "demand": 16481.9,
    "hit_rate": 1.0,
-   "n7": 10
+   "n7": 7
   },
   "badapple": {
    "artist": "Ado",
    "title": "Bad Apple",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
-   "demand": 279.9,
-   "hit_rate": 0.5263157894736842,
-   "n7": 25
+   "last_seen": "2026-12-20",
+   "demand": 141.2,
+   "hit_rate": 0.391304347826087,
+   "n7": 22
   },
   "loveisblind": {
    "artist": "CODE KUNST & Jung Kook",
    "title": "Love is Blind",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
-   "demand": 696.2,
-   "hit_rate": 0.8181818181818182,
-   "n7": 14
+   "last_seen": "2026-12-20",
+   "demand": 348.1,
+   "hit_rate": 0.6923076923076923,
+   "n7": 18
   },
   "theendoftheworld": {
    "artist": "SIENNA SPIRO",
    "title": "The End Of The World",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
-   "demand": 365.6,
-   "hit_rate": 0.6,
-   "n7": 6
+   "last_seen": "2026-12-20",
+   "demand": 357.5,
+   "hit_rate": 0.75,
+   "n7": 5
   },
   "nofkery": {
    "artist": "식케이 , Lil Moshpit",
@@ -102,7 +102,7 @@
    "title": "Slayz",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -122,28 +122,28 @@
    "title": "꿈꾸던 어른이 되었나요?",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
-   "demand": 7739.0,
-   "hit_rate": 0.75,
-   "n7": 11
+   "last_seen": "2026-12-20",
+   "demand": 9700.9,
+   "hit_rate": 1.0,
+   "n7": 12
   },
   "coversong": {
    "artist": "",
    "title": "coversong",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
-   "demand": 0.0,
+   "last_seen": "2026-12-20",
+   "demand": 7255.3,
    "hit_rate": null,
-   "n7": 6
+   "n7": 5
   },
   "weddingdress": {
    "artist": "TAEYANG",
    "title": "Wedding Dress",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
-   "demand": 27.7,
+   "last_seen": "2026-12-20",
+   "demand": 22.7,
    "hit_rate": null,
    "n7": 2
   },
@@ -202,7 +202,7 @@
    "title": "GO WITH THE FLOW",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -212,18 +212,18 @@
    "title": "Runaway",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
-   "demand": 7144.5,
-   "hit_rate": 1.0,
-   "n7": 8
+   "last_seen": "2026-12-20",
+   "demand": 4367.3,
+   "hit_rate": 0.6666666666666666,
+   "n7": 10
   },
   "loveoptions": {
    "artist": "BESTie",
    "title": "Love Options",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "demand": 0.0,
+   "last_seen": "2026-12-20",
+   "demand": 5486.6,
    "hit_rate": null,
    "n7": 5
   },
@@ -242,10 +242,10 @@
    "title": "Dilruba Dilnasheen",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
-   "demand": 13.0,
+   "last_seen": "2026-12-20",
+   "demand": 11.8,
    "hit_rate": null,
-   "n7": 4
+   "n7": 5
   },
   "역대급뷰티풀띵스top5": {
    "artist": "여러분의 1위는",
@@ -282,20 +282,40 @@
    "title": "All Caps",
    "certain": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "demand": 2.2,
-   "hit_rate": null,
-   "n7": 2
+   "last_seen": "2026-12-20",
+   "demand": 780.7,
+   "hit_rate": 0.3333333333333333,
+   "n7": 3
   },
   "beautyfulthings": {
    "artist": "3 incredible performances",
    "title": "Beautyful things",
    "certain": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "demand": 32.3,
+   "last_seen": "2026-12-20",
+   "demand": 28.6,
    "hit_rate": null,
+   "n7": 1
+  },
+  "사랑은왜해": {
+   "artist": "최정철",
+   "title": "사랑은 왜 해",
+   "certain": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "demand": 84.5,
+   "hit_rate": 0.5,
    "n7": 2
+  },
+  "귀귀강강술래": {
+   "artist": "ABM",
+   "title": "귀귀•강강술래",
+   "certain": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "demand": 267.2,
+   "hit_rate": 0.3333333333333333,
+   "n7": 11
   }
  }
 }
