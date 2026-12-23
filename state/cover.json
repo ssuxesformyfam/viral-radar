@@ -1,12 +1,6 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "chart": [
-  {
-   "key": "loveoptions",
-   "artist": "BESTie",
-   "title": "Love Options",
-   "certain": true
-  },
   {
    "key": "연애의조건",
    "artist": "베스티",
@@ -14,15 +8,21 @@
    "certain": true
   },
   {
-   "key": "사랑은왜해",
-   "artist": "최정철",
-   "title": "사랑은 왜 해",
+   "key": "귀귀강강술래",
+   "artist": "ABM",
+   "title": "귀귀・강강술래",
    "certain": true
   },
   {
-   "key": "꿈꾸던어른이되었나요",
-   "artist": "머무르",
-   "title": "꿈꾸던 어른이 되었나요?",
+   "key": "theendoftheworld",
+   "artist": "SIENNA SPIRO",
+   "title": "The End Of The World",
+   "certain": true
+  },
+  {
+   "key": "allcaps",
+   "artist": "Madvillain",
+   "title": "All Caps",
    "certain": true
   }
  ],
@@ -32,10 +32,10 @@
    "title": "연애의 조건",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
-   "demand": 9196.1,
+   "last_seen": "2026-12-24",
+   "demand": 6499.3,
    "hit_rate": 1.0,
-   "n7": 8
+   "n7": 7
   },
   "badapple": {
    "artist": "Ado",
@@ -52,20 +52,20 @@
    "title": "Love is Blind",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
-   "demand": 172.1,
-   "hit_rate": 0.5384615384615384,
-   "n7": 6
+   "last_seen": "2026-12-24",
+   "demand": 164.1,
+   "hit_rate": 0.25,
+   "n7": 8
   },
   "theendoftheworld": {
    "artist": "SIENNA SPIRO",
    "title": "The End Of The World",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
-   "demand": 1838.6,
-   "hit_rate": 0.625,
-   "n7": 13
+   "last_seen": "2026-12-24",
+   "demand": 1960.8,
+   "hit_rate": 0.8333333333333334,
+   "n7": 7
   },
   "nofkery": {
    "artist": "식케이 , Lil Moshpit",
@@ -122,20 +122,20 @@
    "title": "꿈꾸던 어른이 되었나요?",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
-   "demand": 3317.6,
-   "hit_rate": 0.7272727272727273,
-   "n7": 17
+   "last_seen": "2026-12-24",
+   "demand": 2143.0,
+   "hit_rate": 0.7142857142857143,
+   "n7": 15
   },
   "coversong": {
    "artist": "",
    "title": "coversong",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
-   "demand": 3161.8,
-   "hit_rate": 1.0,
-   "n7": 7
+   "last_seen": "2026-12-24",
+   "demand": 1846.0,
+   "hit_rate": null,
+   "n7": 6
   },
   "weddingdress": {
    "artist": "TAEYANG",
@@ -212,9 +212,9 @@
    "title": "Runaway",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
-   "demand": 724.1,
-   "hit_rate": 0.8,
+   "last_seen": "2026-12-24",
+   "demand": 1647.3,
+   "hit_rate": 0.75,
    "n7": 12
   },
   "loveoptions": {
@@ -222,10 +222,10 @@
    "title": "Love Options",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
-   "demand": 3905.1,
+   "last_seen": "2026-12-24",
+   "demand": 27036.9,
    "hit_rate": 1.0,
-   "n7": 8
+   "n7": 4
   },
   "theadultidreamedof": {
    "artist": "MEOMURU",
@@ -282,8 +282,8 @@
    "title": "All Caps",
    "certain": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
-   "demand": 331.8,
+   "last_seen": "2026-12-24",
+   "demand": 265.3,
    "hit_rate": 0.6666666666666666,
    "n7": 5
   },
@@ -302,8 +302,8 @@
    "title": "사랑은 왜 해",
    "certain": true,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-23",
-   "demand": 239.7,
+   "last_seen": "2026-12-24",
+   "demand": 229.8,
    "hit_rate": 0.6666666666666666,
    "n7": 1
   },
@@ -312,9 +312,9 @@
    "title": "귀귀・강강술래",
    "certain": true,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-23",
-   "demand": 2166.5,
-   "hit_rate": 0.75,
+   "last_seen": "2026-12-24",
+   "demand": 3005.1,
+   "hit_rate": 0.8,
    "n7": 15
   },
   "90scristal": {
@@ -362,7 +362,7 @@
    "title": "연애의 조건 FULL CAM",
    "certain": true,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -392,20 +392,50 @@
    "title": "뭐든지 모에화",
    "certain": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "demand": 27759.2,
+   "last_seen": "2026-12-24",
+   "demand": 22108.4,
    "hit_rate": null,
-   "n7": 3
+   "n7": 4
   },
   "beautifulthings": {
    "artist": "ULTIMATE RANKING",
    "title": "BEAUTIFUL THINGS",
    "certain": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 1
+  },
+  "너잘하고있어": {
+   "artist": "은환",
+   "title": "너 잘하고 있어",
+   "certain": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 0
+  },
+  "?thebestperformance|trainingseason": {
+   "artist": "The best performance",
+   "title": "training season",
+   "certain": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 1
+  },
+  "?sing|somewhereonlyweknow": {
+   "artist": "Sing",
+   "title": "Somewhere Only We Know",
+   "certain": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "demand": 0.1,
+   "hit_rate": null,
+   "n7": 2
   }
  }
 }
