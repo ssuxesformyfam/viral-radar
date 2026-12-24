@@ -1,10 +1,10 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "chart": [
   {
-   "key": "연애의조건",
-   "artist": "베스티",
-   "title": "연애의 조건",
+   "key": "꿈꾸던어른이되었나요",
+   "artist": "머무르",
+   "title": "꿈꾸던 어른이 되었나요?",
    "certain": true
   },
   {
@@ -14,15 +14,15 @@
    "certain": true
   },
   {
-   "key": "theendoftheworld",
-   "artist": "SIENNA SPIRO",
-   "title": "The End Of The World",
+   "key": "runaway",
+   "artist": "AURORA",
+   "title": "Runaway",
    "certain": true
   },
   {
-   "key": "allcaps",
-   "artist": "Madvillain",
-   "title": "All Caps",
+   "key": "연애의조건",
+   "artist": "베스티",
+   "title": "연애의 조건",
    "certain": true
   }
  ],
@@ -32,10 +32,10 @@
    "title": "연애의 조건",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
-   "demand": 6499.3,
+   "last_seen": "2026-12-25",
+   "demand": 5319.0,
    "hit_rate": 1.0,
-   "n7": 7
+   "n7": 3
   },
   "badapple": {
    "artist": "Ado",
@@ -52,9 +52,9 @@
    "title": "Love is Blind",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
-   "demand": 164.1,
-   "hit_rate": 0.25,
+   "last_seen": "2026-12-25",
+   "demand": 203.0,
+   "hit_rate": 0.2222222222222222,
    "n7": 8
   },
   "theendoftheworld": {
@@ -62,10 +62,10 @@
    "title": "The End Of The World",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
-   "demand": 1960.8,
-   "hit_rate": 0.8333333333333334,
-   "n7": 7
+   "last_seen": "2026-12-25",
+   "demand": 788.0,
+   "hit_rate": 0.375,
+   "n7": 10
   },
   "nofkery": {
    "artist": "식케이 , Lil Moshpit",
@@ -122,20 +122,20 @@
    "title": "꿈꾸던 어른이 되었나요?",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
-   "demand": 2143.0,
-   "hit_rate": 0.7142857142857143,
-   "n7": 15
+   "last_seen": "2026-12-25",
+   "demand": 7453.4,
+   "hit_rate": 1.0,
+   "n7": 12
   },
   "coversong": {
    "artist": "",
    "title": "coversong",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
-   "demand": 1846.0,
+   "last_seen": "2026-12-25",
+   "demand": 548.6,
    "hit_rate": null,
-   "n7": 6
+   "n7": 3
   },
   "weddingdress": {
    "artist": "TAEYANG",
@@ -212,18 +212,18 @@
    "title": "Runaway",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
-   "demand": 1647.3,
-   "hit_rate": 0.75,
-   "n7": 12
+   "last_seen": "2026-12-25",
+   "demand": 526.4,
+   "hit_rate": 0.8,
+   "n7": 8
   },
   "loveoptions": {
    "artist": "BESTie",
    "title": "Love Options",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
-   "demand": 27036.9,
+   "last_seen": "2026-12-25",
+   "demand": 17279.2,
    "hit_rate": 1.0,
    "n7": 4
   },
@@ -282,10 +282,10 @@
    "title": "All Caps",
    "certain": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-24",
-   "demand": 265.3,
-   "hit_rate": 0.6666666666666666,
-   "n7": 5
+   "last_seen": "2026-12-25",
+   "demand": 214.2,
+   "hit_rate": 0.5,
+   "n7": 3
   },
   "beautyfulthings": {
    "artist": "3 incredible performances",
@@ -312,17 +312,17 @@
    "title": "귀귀・강강술래",
    "certain": true,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
-   "demand": 3005.1,
-   "hit_rate": 0.8,
-   "n7": 15
+   "last_seen": "2026-12-25",
+   "demand": 5184.7,
+   "hit_rate": 0.7857142857142857,
+   "n7": 21
   },
   "90scristal": {
    "artist": "DEAN",
    "title": "90s Cristal",
    "certain": true,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-25",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -352,17 +352,17 @@
    "title": "Back In Black",
    "certain": true,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "demand": 87.0,
-   "hit_rate": 0.2727272727272727,
-   "n7": 10
+   "last_seen": "2026-12-25",
+   "demand": 45.3,
+   "hit_rate": 0.35714285714285715,
+   "n7": 14
   },
   "연애의조건fullcam": {
    "artist": "투어스",
    "title": "연애의 조건 FULL CAM",
    "certain": true,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -382,7 +382,7 @@
    "title": "Merry Kiss 딩고뮤직 dingo Music",
    "certain": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -402,17 +402,17 @@
    "title": "BEAUTIFUL THINGS",
    "certain": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
-   "demand": 0.0,
+   "last_seen": "2026-12-25",
+   "demand": 40039.9,
    "hit_rate": null,
-   "n7": 1
+   "n7": 2
   },
   "너잘하고있어": {
    "artist": "은환",
    "title": "너 잘하고 있어",
    "certain": true,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -436,6 +436,16 @@
    "demand": 0.1,
    "hit_rate": null,
    "n7": 2
+  },
+  "kyuhyunkwonjinahsamkim|wish": {
+   "artist": "KYUHYUN, Kwon Jin Ah & SAM KIM",
+   "title": "Wish",
+   "certain": true,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 0
   }
  }
 }
