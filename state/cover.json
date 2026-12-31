@@ -1,12 +1,6 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "chart": [
-  {
-   "key": "꿈꾸던어른이되었나요",
-   "artist": "머무르",
-   "title": "꿈꾸던 어른이 되었나요?",
-   "certain": true
-  },
   {
    "key": "귀귀강강술래",
    "artist": "ABM",
@@ -14,15 +8,21 @@
    "certain": true
   },
   {
-   "key": "theendoftheworld",
-   "artist": "SIENNA SPIRO",
-   "title": "The End Of The World",
-   "certain": true
-  },
-  {
    "key": "별이떨어지네",
    "artist": "민희",
    "title": "별이 떨어지네",
+   "certain": true
+  },
+  {
+   "key": "꿈꾸던어른이되었나요",
+   "artist": "머무르",
+   "title": "꿈꾸던 어른이 되었나요?",
+   "certain": true
+  },
+  {
+   "key": "theendoftheworld",
+   "artist": "SIENNA SPIRO",
+   "title": "The End Of The World",
    "certain": true
   }
  ],
@@ -52,20 +52,20 @@
    "title": "Love is Blind",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-31",
-   "demand": 130.3,
-   "hit_rate": 0.21428571428571427,
-   "n7": 12
+   "last_seen": "2027-01-01",
+   "demand": 146.6,
+   "hit_rate": 0.3333333333333333,
+   "n7": 16
   },
   "theendoftheworld": {
    "artist": "SIENNA SPIRO",
    "title": "The End Of The World",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-31",
-   "demand": 1340.3,
-   "hit_rate": 0.7272727272727273,
-   "n7": 7
+   "last_seen": "2027-01-01",
+   "demand": 681.5,
+   "hit_rate": 0.7,
+   "n7": 6
   },
   "nofkery": {
    "artist": "식케이 , Lil Moshpit",
@@ -122,10 +122,10 @@
    "title": "꿈꾸던 어른이 되었나요?",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-31",
-   "demand": 4787.4,
-   "hit_rate": 0.8,
-   "n7": 7
+   "last_seen": "2027-01-01",
+   "demand": 2069.9,
+   "hit_rate": 0.7777777777777778,
+   "n7": 10
   },
   "coversong": {
    "artist": "",
@@ -212,28 +212,28 @@
    "title": "Runaway",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
-   "demand": 288.0,
-   "hit_rate": 1.0,
-   "n7": 7
+   "last_seen": "2027-01-01",
+   "demand": 2429.0,
+   "hit_rate": null,
+   "n7": 10
   },
   "loveoptions": {
    "artist": "BESTie",
    "title": "Love Options",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
-   "demand": 9500.6,
+   "last_seen": "2027-01-01",
+   "demand": 0.0,
    "hit_rate": null,
-   "n7": 2
+   "n7": 1
   },
   "theadultidreamedof": {
    "artist": "MEOMURU",
    "title": "The Adult I Dreamed Of",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
-   "demand": 219.1,
+   "last_seen": "2027-01-01",
+   "demand": 175.4,
    "hit_rate": 0.3333333333333333,
    "n7": 2
   },
@@ -242,10 +242,10 @@
    "title": "Dilruba Dilnasheen",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
-   "demand": 105.9,
+   "last_seen": "2027-01-01",
+   "demand": 64.6,
    "hit_rate": 0.25,
-   "n7": 7
+   "n7": 10
   },
   "역대급뷰티풀띵스top5": {
    "artist": "여러분의 1위는",
@@ -312,10 +312,10 @@
    "title": "귀귀・강강술래",
    "certain": true,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-31",
-   "demand": 7187.5,
-   "hit_rate": 0.8571428571428571,
-   "n7": 6
+   "last_seen": "2027-01-01",
+   "demand": 5672.0,
+   "hit_rate": 0.8125,
+   "n7": 7
   },
   "90scristal": {
    "artist": "DEAN",
@@ -522,7 +522,7 @@
    "title": "발라드",
    "certain": true,
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -532,10 +532,10 @@
    "title": "별이 떨어지네",
    "certain": true,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
-   "demand": 553.4,
-   "hit_rate": 0.5,
-   "n7": 17
+   "last_seen": "2027-01-01",
+   "demand": 1232.1,
+   "hit_rate": 0.8571428571428571,
+   "n7": 15
   },
   "musthavelove": {
    "artist": "Brown Eyed Girls & SG Wannabe",
@@ -582,7 +582,7 @@
    "title": "눈물이 나",
    "certain": true,
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -602,10 +602,50 @@
    "title": "CÓMO SONARÍA GNARLY",
    "certain": true,
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 1
+  },
+  "snowman": {
+   "artist": "Sia",
+   "title": "Snowman",
+   "certain": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "demand": 243.9,
+   "hit_rate": 0.6470588235294118,
+   "n7": 13
+  },
+  "bestie": {
+   "artist": "Love Options",
+   "title": "BESTie",
+   "certain": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "demand": 853.1,
+   "hit_rate": null,
+   "n7": 1
+  },
+  "지옥에서누가돌아왔게|acdc": {
+   "artist": "💥지옥에서 누가 돌아왔게~",
+   "title": "AC/DC",
+   "certain": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 0
+  },
+  "hearts2hearts|h2h": {
+   "artist": "hearts2hearts",
+   "title": "H2h",
+   "certain": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 0
   }
  }
 }
