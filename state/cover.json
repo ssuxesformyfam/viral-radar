@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "chart": [
   {
    "key": "귀귀강강술래",
@@ -8,9 +8,9 @@
    "certain": true
   },
   {
-   "key": "별이떨어지네",
-   "artist": "민희",
-   "title": "별이 떨어지네",
+   "key": "발루바",
+   "artist": "현영",
+   "title": "발루바",
    "certain": true
   },
   {
@@ -20,9 +20,9 @@
    "certain": true
   },
   {
-   "key": "theendoftheworld",
-   "artist": "SIENNA SPIRO",
-   "title": "The End Of The World",
+   "key": "별이떨어지네",
+   "artist": "민희",
+   "title": "별이 떨어지네",
    "certain": true
   }
  ],
@@ -32,10 +32,10 @@
    "title": "연애의 조건",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
-   "demand": 14264.0,
+   "last_seen": "2027-01-02",
+   "demand": 3023.3,
    "hit_rate": 1.0,
-   "n7": 3
+   "n7": 2
   },
   "badapple": {
    "artist": "Ado",
@@ -52,9 +52,9 @@
    "title": "Love is Blind",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
-   "demand": 146.6,
-   "hit_rate": 0.3333333333333333,
+   "last_seen": "2027-01-02",
+   "demand": 185.2,
+   "hit_rate": 0.4444444444444444,
    "n7": 16
   },
   "theendoftheworld": {
@@ -62,10 +62,10 @@
    "title": "The End Of The World",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
-   "demand": 681.5,
-   "hit_rate": 0.7,
-   "n7": 6
+   "last_seen": "2027-01-02",
+   "demand": 301.4,
+   "hit_rate": 0.5,
+   "n7": 7
   },
   "nofkery": {
    "artist": "식케이 , Lil Moshpit",
@@ -122,10 +122,10 @@
    "title": "꿈꾸던 어른이 되었나요?",
    "certain": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
-   "demand": 2069.9,
-   "hit_rate": 0.7777777777777778,
-   "n7": 10
+   "last_seen": "2027-01-02",
+   "demand": 1482.1,
+   "hit_rate": 0.8571428571428571,
+   "n7": 12
   },
   "coversong": {
    "artist": "",
@@ -212,18 +212,18 @@
    "title": "Runaway",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
-   "demand": 2429.0,
+   "last_seen": "2027-01-02",
+   "demand": 33218.3,
    "hit_rate": null,
-   "n7": 10
+   "n7": 11
   },
   "loveoptions": {
    "artist": "BESTie",
    "title": "Love Options",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
-   "demand": 0.0,
+   "last_seen": "2027-01-02",
+   "demand": 11476.0,
    "hit_rate": null,
    "n7": 1
   },
@@ -232,20 +232,20 @@
    "title": "The Adult I Dreamed Of",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
-   "demand": 175.4,
-   "hit_rate": 0.3333333333333333,
-   "n7": 2
+   "last_seen": "2027-01-02",
+   "demand": 91.8,
+   "hit_rate": null,
+   "n7": 1
   },
   "dilrubadilnasheen": {
    "artist": "WHO SANG IT BETTER",
    "title": "Dilruba Dilnasheen",
    "certain": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
-   "demand": 64.6,
-   "hit_rate": 0.25,
-   "n7": 10
+   "last_seen": "2027-01-02",
+   "demand": 77.7,
+   "hit_rate": 0.3333333333333333,
+   "n7": 6
   },
   "역대급뷰티풀띵스top5": {
    "artist": "여러분의 1위는",
@@ -312,10 +312,10 @@
    "title": "귀귀・강강술래",
    "certain": true,
    "first_seen": "2026-12-20",
-   "last_seen": "2027-01-01",
-   "demand": 5672.0,
-   "hit_rate": 0.8125,
-   "n7": 7
+   "last_seen": "2027-01-02",
+   "demand": 6328.1,
+   "hit_rate": 0.9285714285714286,
+   "n7": 8
   },
   "90scristal": {
    "artist": "DEAN",
@@ -532,10 +532,10 @@
    "title": "별이 떨어지네",
    "certain": true,
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01",
-   "demand": 1232.1,
-   "hit_rate": 0.8571428571428571,
-   "n7": 15
+   "last_seen": "2027-01-02",
+   "demand": 394.3,
+   "hit_rate": 0.7142857142857143,
+   "n7": 11
   },
   "musthavelove": {
    "artist": "Brown Eyed Girls & SG Wannabe",
@@ -602,7 +602,7 @@
    "title": "CÓMO SONARÍA GNARLY",
    "certain": true,
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 1
@@ -632,7 +632,7 @@
    "title": "AC/DC",
    "certain": true,
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
@@ -643,6 +643,46 @@
    "certain": true,
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 0
+  },
+  "발루바": {
+   "artist": "현영",
+   "title": "발루바",
+   "certain": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "demand": 1851.8,
+   "hit_rate": 0.6923076923076923,
+   "n7": 16
+  },
+  "만찬가": {
+   "artist": "TAEYEON",
+   "title": "만찬가",
+   "certain": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "demand": 36.7,
+   "hit_rate": 0.3333333333333333,
+   "n7": 5
+  },
+  "선생님과함께부르는달담|졸업": {
+   "artist": "선생님과 함께 부르는 달담",
+   "title": "졸업🎓",
+   "certain": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "demand": 0.0,
+   "hit_rate": null,
+   "n7": 0
+  },
+  "한결같은현지네": {
+   "artist": "꿈꾸던 어른이 되었나요",
+   "title": "한결같은현지네",
+   "certain": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
    "demand": 0.0,
    "hit_rate": null,
    "n7": 0
